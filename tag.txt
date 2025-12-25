@@ -1,3 +1,5 @@
 welcome to GitHub
 this is my second message
-this is my thirsd message
+this is my thirsd messageI am very excited to learn git
+I an very excited to learn git
+I am very excited to learn git
